@@ -327,3 +327,7 @@ code {
   .api-actions { gap: 0.65rem; }
   .theme-toggle [data-theme-toggle-label] { display: none; }
 }
+
+.policy { max-width: 720px; margin: 0 auto; padding: 4rem 1.5rem; }
+.policy h2 { margin: 2rem 0 0; font-size: 1.4rem; }
+.policy p { margin: 0.75rem 0 0; color: var(--slate); line-height: 1.6; }
