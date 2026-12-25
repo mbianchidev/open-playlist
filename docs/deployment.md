@@ -25,8 +25,7 @@ cancels in-progress runs when a newer one starts.
 
 ## Specification access and retries
 
-The specification is public. If it becomes private, configure the optional
-`OPEN_PLAYLIST_ENGINE_TOKEN` repository secret with access to it. A failed download
+The specification is public, so the workflow needs no token. A failed download
 fails the `build` job before artifact upload, so nothing is deployed.
 
 **Re-run failed jobs** on a run whose `deploy` job failed redeploys the artifact
@@ -43,4 +42,4 @@ compact lockups and switch with the site theme. Surface colors in
 `site/styles.css` are tints of the kit's Deep blue; text pairs follow the kit's
 approved contrast pairs. `assets/projects/open-playlist-engine.svg` is Open
 Playlist Engine's own mark from `docs/assets/mark.svg` in
-[open-playlist-engine](https://github.com/mbianchidev/open-playlist-engine).
+[open-playlist-engine](https://github.com/synctune-music/open-playlist-engine).

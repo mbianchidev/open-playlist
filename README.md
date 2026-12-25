@@ -21,7 +21,7 @@ Music is for everyone, everywhere. Playlists should not be prisoners of platform
 ## The Open Playlist API Specification
 
 The canonical OpenAPI specification is maintained in
-[`open-playlist-engine`](https://github.com/mbianchidev/open-playlist-engine/blob/main/openapi/open-playlist.yaml).
+[`open-playlist-engine`](https://github.com/synctune-music/open-playlist-engine/blob/main/openapi/open-playlist.yaml).
 The current contract uses **OpenAPI 3.0.3** and is versioned as **0.2.0**.
 
 An interactive API reference and project landing page are published to GitHub Pages at **https://open-playlist.synctune.it/** (deployed automatically from the [`site/`](site/) directory via [GitHub Actions](.github/workflows/deploy-pages.yml)). The Pages workflow fetches and publishes the latest canonical spec as [`open-playlist.yaml`](https://open-playlist.synctune.it/open-playlist.yaml), including on a periodic schedule so spec-only changes in `open-playlist-engine` are picked up without code changes here.
@@ -166,7 +166,7 @@ import-limit, export-manifest, and organizer schemas.
 
 ## Getting Started
 
-- See the [OpenAPI Specification](https://github.com/mbianchidev/open-playlist-engine/blob/main/openapi/open-playlist.yaml) for the full API contract.
+- See the [OpenAPI Specification](https://github.com/synctune-music/open-playlist-engine/blob/main/openapi/open-playlist.yaml) for the full API contract.
 - See the [Provider Onboarding Guide](docs/onboarding.md) for integration resources, sample requests, reference adapters, and mapping notes.
 
 ## Contributing
